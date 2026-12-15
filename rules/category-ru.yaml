@@ -43,6 +43,7 @@ payload:
     - +.alfa-usa.com
     - +.alfa.me
     - +.alfabank.com
+    - +.alfabank.sale
     - +.alfabank.st
     - +.alfafinance.biz
     - +.alfafuture.com
@@ -203,6 +204,8 @@ payload:
     - +.eadaily.org
     - +.eaptechka.online
     - +.edadeal.io
+    - +.edna.id
+    - +.edna.io
     - +.edu22.info
     - +.eginvestments.net
     - +.eleksir.finance
@@ -449,6 +452,7 @@ payload:
     - +.kubankredit.com
     - +.kubankredit.net
     - +.kudago.com
+    - +.kvantora.ai
     - +.lead-pro2023.online
     - +.lenta.com
     - +.lenta.tech
@@ -499,7 +503,6 @@ payload:
     - +.mradx.net
     - +.mts-ws.net
     - +.murom.info
-    - +.mvideo.edna.io
     - +.mvk.com
     - +.my-manager-account.com
     - +.my.com
@@ -818,6 +821,7 @@ payload:
     - +.tildacdn.net
     - +.timeweb.cloud
     - +.timeweb.com
+    - +.timeweb.org
     - +.timeweb.tech
     - +.timewebcloud.kz
     - +.tinkoff-anketa.site
@@ -831,6 +835,7 @@ payload:
     - +.tinkoffmobile.com
     - +.tinkoffreg.site
     - +.tips.tips
+    - +.tiwi.pro
     - +.tlnkof.xyz
     - +.tlnkoff-open.xyz
     - +.tochka-tech.com
@@ -838,11 +843,13 @@ payload:
     - +.tok.media
     - +.tokenator.top
     - +.tomion.org
+    - +.tomyo.app
     - +.topcards.pro
     - +.topdeposit.pro
     - +.trbcdn.net
     - +.turbopages.org
     - +.tvoyodbo.online
+    - +.twc1.net
     - +.tynkoff.cc
     - +.ubs.com
     - +.ucoz.ae

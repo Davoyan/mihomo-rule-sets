@@ -3,6 +3,7 @@ payload:
     - +.sovcombank.*
     - +.tinkoff.*
     - +.1018213540.rsc.cdn77.org
+    - +.1440.space
     - +.1917live.red
     - +.1cfresh.com
     - +.1internet.tv
@@ -345,6 +346,7 @@ payload:
     - +.icqvideo.com
     - +.ideco.dev
     - +.ifconfig.me
+    - +.imob.is
     - +.investalfabank.com
     - +.investlaboratory.com
     - +.ip.sb

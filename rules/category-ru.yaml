@@ -5,6 +5,9 @@ payload:
     - +.1018213540.rsc.cdn77.org
     - +.1440.space
     - +.1917live.red
+    - +.1c-connect.com
+    - +.1c.fitness
+    - +.1cdialog.com
     - +.1cfresh.com
     - +.1internet.tv
     - +.24h.tv
@@ -25,6 +28,7 @@ payload:
     - +.3ebra.net
     - +.4epenaxa.com
     - +.4meeting.me
+    - +.585.cloud
     - +.5post.market
     - +.absolutbank.com
     - +.accesspoint.uz
@@ -49,26 +53,34 @@ payload:
     - +.alfafinance.biz
     - +.alfafuture.com
     - +.alfafx.com
+    - +.alfaonline.org
+    - +.alfapartners.tech
     - +.alfaprivate.com
     - +.alformacap.com
     - +.alformacapital.com
     - +.algoritmika.org
     - +.altbank.com
     - +.altynbank.com
+    - +.amalgama-lab.com
     - +.amt-insurance.com
     - +.animego.me
     - +.antiphishing.nl
     - +.anytimeru.com
     - +.aodahl.com
     - +.api.sypexgeo.net
+    - +.aplaut.io
     - +.apptrackpets.com
     - +.armgs.team
     - +.artel.watch
     - +.arteldoc.com
     - +.arteldoc.tv
+    - +.as50464.net
     - +.asiangooglenetwork.com
     - +.astrasend.net
+    - +.astrum.team
+    - +.astrum.top
     - +.at.ua
+    - +.atisu.tech
     - +.atomyze.tech
     - +.attachmy.com
     - +.autobahn.db.com
@@ -81,6 +93,7 @@ payload:
     - +.baltinvestbank.com
     - +.baltnews.com
     - +.baltnews.lt
+    - +.band.link
     - +.bank131.com
     - +.banka-ui.dev
     - +.bankonline.center
@@ -110,8 +123,10 @@ payload:
     - +.bizmrg.com
     - +.bk.mufg.jp
     - +.bk6bba-resources.com
+    - +.blackrussia.online
     - +.bonus-card.ml
     - +.book1917.live
+    - +.boomstream.com
     - +.boosty.to
     - +.botmechanic.io
     - +.bronevik.com
@@ -131,7 +146,9 @@ payload:
     - +.cdnvideohub.com
     - +.ceramet.net
     - +.cert-gib.com
+    - +.championat.com
     - +.chat2desk.com
+    - +.chatium.io
     - +.checkip.amazonaws.com
     - +.chipcore.com
     - +.chizhik.club
@@ -150,14 +167,18 @@ payload:
     - +.comss.one
     - +.comss.online
     - +.comss.org
+    - +.coolclever.tech
     - +.copymonkey.app
     - +.corona-perevod.com
     - +.coronaperevod.com
     - +.corp.express
     - +.creditdevelopment.pro
+    - +.ctc.media
+    - +.ctcru.tech
     - +.cups.online
     - +.cybercrimecon.com
     - +.dahlmessenger.com
+    - +.dashamail.com
     - +.dashly.app
     - +.dashly.help
     - +.dashly.io
@@ -173,9 +194,13 @@ payload:
     - +.dert.online
     - +.dert.site
     - +.dert.tech
+    - +.detmir.st
     - +.dev-my.com
     - +.dev-my.games
     - +.devmachine.ai
+    - +.dikidi.app
+    - +.dikidi.net
+    - +.dion.vc
     - +.dodois.com
     - +.dodois.io
     - +.dodopizza.com
@@ -204,7 +229,10 @@ payload:
     - +.eadaily.info
     - +.eadaily.net
     - +.eadaily.org
+    - +.eaglecdn.com
     - +.eaptechka.online
+    - +.ecom.tech
+    - +.ecom4pay.com
     - +.edadeal.io
     - +.edna.id
     - +.edna.io
@@ -232,12 +260,14 @@ payload:
     - +.esrt.space
     - +.esrt.tech
     - +.esrt.website
+    - +.etagi.com
     - +.etna.ai
     - +.evrasia.rest
     - +.ewisdom.us.kg
     - +.express.ms
     - +.f6.dev
     - +.f6.security
+    - +.faberlic.com
     - +.facct.email
     - +.fix-price.com
     - +.flocktory.com
@@ -246,6 +276,7 @@ payload:
     - +.flowwow.com
     - +.fon.bet
     - +.fon.promo
+    - +.foodpicasso.com
     - +.foto-planeta.com
     - +.four-seasons.group
     - +.freeassange.tech
@@ -259,6 +290,8 @@ payload:
     - +.gazprombank.com
     - +.gazprombank.investments
     - +.gazprombank.tech
+    - +.gdebenz.org
+    - +.gdetoplivo.app
     - +.genetic-technologies.am
     - +.genotek.am
     - +.genotek.es
@@ -266,6 +299,8 @@ payload:
     - +.genotek.health
     - +.gerwin.io
     - +.getsynapse.io
+    - +.ggsel.com
+    - +.ggsel.net
     - +.gib-global.com
     - +.gib.sg
     - +.gibdev.net
@@ -292,6 +327,7 @@ payload:
     - +.groupib.ae
     - +.groupib.sg
     - +.groupib.us
+    - +.gta5rp.com
     - +.gw2ru.com
     - +.haicomdc.com
     - +.halva.email
@@ -301,7 +337,9 @@ payload:
     - +.halva.tel
     - +.hayya.ae
     - +.hellodoc.app
+    - +.helpdeskeddy.com
     - +.hh.kz
+    - +.holst.so
     - +.home.bank
     - +.host1861554.hostland.pro
     - +.hva.im
@@ -347,16 +385,24 @@ payload:
     - +.icqvideo.com
     - +.ideco.dev
     - +.ifconfig.me
+    - +.iiko.cards
+    - +.iiko.it
+    - +.iiko.pro
     - +.imob.is
+    - +.imshop.io
+    - +.insales-cdn.com
     - +.investalfabank.com
     - +.investlaboratory.com
     - +.ip.sb
     - +.ipapi.is
     - +.ipify.org
     - +.iplocate.io
+    - +.iptv2021.com
+    - +.iptv2022.com
     - +.it-territory.com
     - +.ivi.tv
     - +.ivicdn.tv
+    - +.ivideon.com
     - +.ixbt.com
     - +.ixbt.games
     - +.ixbt.market
@@ -382,8 +428,10 @@ payload:
     - +.jump.finance
     - +.jump.taxi
     - +.justveryok.com
+    - +.k2.cloud
     - +.kalarona.org
     - +.kamkombank.pro
+    - +.kari.com
     - +.kaspersky-labs.com
     - +.kaspersky.be
     - +.kaspersky.ca
@@ -426,11 +474,14 @@ payload:
     - +.khural.org
     - +.kinescope.io
     - +.kinescopecdn.net
+    - +.kinoafisha.info
     - +.kinorium.com
     - +.kk.bank
     - +.knightspeak.com
+    - +.konsol.pro
     - +.kontur-inc.com
     - +.kontur.host
+    - +.kontur.tools
     - +.korona-perevod.com
     - +.korona.com
     - +.korona.net
@@ -439,6 +490,7 @@ payload:
     - +.koshelek.app
     - +.kp-config-smart-tv.akamaized.net
     - +.kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
+    - +.kpcdn.net
     - +.ktalk.host
     - +.ktech.team
     - +.kuban-credit.biz
@@ -459,16 +511,26 @@ payload:
     - +.lead-pro2023.online
     - +.lenta.com
     - +.lenta.tech
+    - +.level.travel
     - +.lexgarant.com
+    - +.lfstrm.tv
+    - +.licard.com
+    - +.limehd.tv
+    - +.litres.io
+    - +.livejournal.com
+    - +.livejournal.net
     - +.lmru.tech
     - +.locko-bank.info
     - +.lomont.site
     - +.lovina.app
+    - +.loymax.tech
     - +.magnit.com
     - +.mail-carrotquest.io
     - +.mailicq.org
     - +.mangalib.me
     - +.maritimebank.com
+    - +.matreshka.gg
+    - +.maxma.com
     - +.mcc250.pub.3gppnetwork.org
     - +.mcs.st
     - +.mediascope.net
@@ -494,9 +556,11 @@ payload:
     - +.mirandaicq.com
     - +.miya-news.online
     - +.mizuhogroup.com
+    - +.mng.tl
     - +.mobile-bb.com
     - +.mobile-icq.com
     - +.mobileicq.com
+    - +.moedelo.org
     - +.moex.com
     - +.more.tv
     - +.moscow
@@ -504,8 +568,10 @@ payload:
     - +.movika.com
     - +.mp.world
     - +.mpgw-my.com
+    - +.mpstats.io
     - +.mradx.net
     - +.mts-ws.net
+    - +.mts.investments
     - +.murom.info
     - +.mvk.com
     - +.my-manager-account.com
@@ -516,12 +582,15 @@ payload:
     - +.myoffice.team
     - +.mytopf.com
     - +.mytrk.link
+    - +.na-avtobus.com
     - +.nasporte.life
     - +.nasporte.pro
     - +.nationalclearingcenter.com
     - +.nationalclearingcentre.com
     - +.naydex.net
     - +.ncc-qccp.com
+    - +.nekto.me
+    - +.nektome.online
     - +.neon.click
     - +.netcraze.club
     - +.netcraze.link
@@ -532,6 +601,8 @@ payload:
     - +.noda.finance
     - +.noticias-rt.com
     - +.notimundo.press
+    - +.novabev.com
+    - +.novofon.com
     - +.novoshakhtinsk.org
     - +.ntagil.org
     - +.o7.com
@@ -549,9 +620,12 @@ payload:
     - +.okkoapi.tv
     - +.okl.lt
     - +.okolo.app
+    - +.onlinetestpad.com
     - +.opennet.dev
     - +.oskelly.co
     - +.oskol.city
+    - +.osmicards.com
+    - +.osnova.io
     - +.ostin.com
     - +.otzovik.com
     - +.ozon.app
@@ -573,17 +647,23 @@ payload:
     - +.ozonru.eu
     - +.ozonru.me
     - +.ozonusercontent.com
+    - +.paysecurepayment.com
     - +.paywb.com
     - +.payzonaecom.com
     - +.perekrestok.com
     - +.perevodkorona.com
     - +.pixonic.com
+    - +.platform24.tv
+    - +.plati.market
     - +.pobeda.page
     - +.podryad.tv
+    - +.polaris-iot.com
     - +.polly.events
     - +.polza.ai
     - +.popmechanic.io
+    - +.posiflora.com
     - +.posl-t.org
+    - +.postupi.online
     - +.poudobnee.com
     - +.pravmir.com
     - +.premier.one
@@ -602,6 +682,10 @@ payload:
     - +.pushgrow.io
     - +.pvubank.com
     - +.pz.help
+    - +.qiwi.com
+    - +.qtickets.events
+    - +.qtickets.tech
+    - +.quickresto.org
     - +.rabbitcounter.com
     - +.randomgodbot.com
     - +.rbsgate.com
@@ -612,16 +696,21 @@ payload:
     - +.redheadsound.studio
     - +.reg.cloud
     - +.reg.com
+    - +.regru.cloud
     - +.remanga.org
+    - +.ren.tv
     - +.renins.com
     - +.reso-med.com
+    - +.restoplace.cc
     - +.restream-media.net
+    - +.retailcrm.tech
     - +.robohall.tech
     - +.robotext.io
     - +.roistat.com
     - +.romanovs100.com
     - +.rosbank-credit.com
     - +.roscap.com
+    - +.rosdomofon.com
     - +.rossiyasegodnya.com
     - +.rostaxi.org
     - +.rshb.pro
@@ -689,6 +778,7 @@ payload:
     - +.russiabeyond.com
     - +.russiacalling.com
     - +.russiaislove.com
+    - +.russianfood.com
     - +.russiatoday.com
     - +.russiatoday.net
     - +.russiatoday.tv
@@ -731,6 +821,7 @@ payload:
     - +.sbruss.store
     - +.scb.im
     - +.seclab.lat
+    - +.securepaymentacs.com
     - +.securetpayment.com
     - +.selcdn.net
     - +.selectel.academy
@@ -751,11 +842,14 @@ payload:
     - +.shop-rt.com
     - +.shopstory.live
     - +.showip.net
+    - +.siberianhealth.com
     - +.sinonim.org
+    - +.sipuni.com
     - +.sistema-capital.com
     - +.skbx.pro
     - +.skillbox.pro
     - +.sky.pro
+    - +.skyeng.tech
     - +.slavia-bank.com
     - +.slaviabank.com
     - +.slavicstar.com
@@ -777,16 +871,20 @@ payload:
     - +.spasibo.digital
     - +.spasibo.market
     - +.spbbank.com
+    - +.sprosivracha.com
     - +.sprut.io
+    - +.sputnik8.com
     - +.sputnikglobe.com
     - +.sputnikimages.com
     - +.sputnikmediabank.com
     - +.sputniknews.com
     - +.srv-hub.org
     - +.standoff365.com
+    - +.start.film
     - +.static-storage.net
     - +.staticmy.com
     - +.su
+    - +.sunlight.net
     - +.support-uber.com
     - +.svoy.academy
     - +.svy59w.shop
@@ -796,6 +894,7 @@ payload:
     - +.t-capy.org
     - +.t-finance.group
     - +.t-gorod.org
+    - +.t-static-online.com
     - +.t-tech.dev
     - +.t-tech.team
     - +.t-tps.org
@@ -803,6 +902,9 @@ payload:
     - +.t1.cloud
     - +.tak-pravilno.com
     - +.tamtam.chat
+    - +.taplink.cc
+    - +.taplink.st
+    - +.taplink.ws
     - +.tarantool.io
     - +.targetads.io
     - +.tatar
@@ -810,19 +912,27 @@ payload:
     - +.taxiguru.org
     - +.taxitax.org
     - +.taxsee.com
+    - +.tb-online.com
+    - +.tb-online.site
+    - +.tb.online
     - +.tbank-online.com
+    - +.tbank-online.site
     - +.tbankjob.site
     - +.tehnodom.com
     - +.telega.info
     - +.telega.me
+    - +.telmed.tech
     - +.terratraf.com
     - +.terratraf.io
     - +.therussiaforum.com
+    - +.threads.im
     - +.tilda.cc
     - +.tilda.ws
     - +.tildaapi.com
+    - +.tildaapi.one
     - +.tildacdn.com
     - +.tildacdn.net
+    - +.tildacdn.pub
     - +.timeweb.cloud
     - +.timeweb.com
     - +.timeweb.org
@@ -850,6 +960,7 @@ payload:
     - +.tomyo.app
     - +.topcards.pro
     - +.topdeposit.pro
+    - +.trassir.com
     - +.trbcdn.net
     - +.turbopages.org
     - +.tvoyodbo.online
@@ -879,6 +990,7 @@ payload:
     - +.ucozmail.com
     - +.ucozmedia.com
     - +.ucoztemplates.com
+    - +.uds.app
     - +.ukit.ai
     - +.ukit.com
     - +.ukit.group
@@ -888,10 +1000,13 @@ payload:
     - +.uni.rest
     - +.unidraw.io
     - +.unirest.tech
+    - +.unisender.com
     - +.unistream.com
+    - +.unitiki.com
     - +.userapi.com
     - +.usocial.pro
     - +.vakobank.com
+    - +.vhcdn.com
     - +.vigo.tech
     - +.vimu.tv
     - +.viqeo.tv
@@ -908,6 +1023,7 @@ payload:
     - +.vk.link
     - +.vk.me
     - +.vk.team
+    - +.vk.video
     - +.vkcache.com
     - +.vkcdnservice.com
     - +.vkclips.app
@@ -937,6 +1053,7 @@ payload:
     - +.vozvratnalogov.online
     - +.vscale.blog
     - +.vscale.io
+    - +.vsezapravki.com
     - +.vtb-direct.com
     - +.vtb-russia.com
     - +.vtb.bank.in
@@ -950,6 +1067,7 @@ payload:
     - +.vtbkep.site
     - +.vtbpartners.com
     - +.vtbrussia.com
+    - +.wambacdn.net
     - +.warehouse.domains
     - +.watchingthehawks.com
     - +.wb.am
@@ -959,6 +1077,9 @@ payload:
     - +.wbcontent.net
     - +.wbstatic.net
     - +.wbwh.tech
+    - +.web-cabinet-online.com
+    - +.webbankir.team
+    - +.webcaster.pro
     - +.webvisor.com
     - +.webvisor.org
     - +.whitesaas.com
@@ -977,6 +1098,7 @@ payload:
     - +.wildberries.uz
     - +.windsurf.com
     - +.wink.am
+    - +.wmbcdn.com
     - +.womba-t.org
     - +.worldcuprussia.com
     - +.x5.ai
@@ -1080,17 +1202,22 @@ payload:
     - +.yango.taxi
     - +.yango.tech
     - +.yangofellowship.com
+    - +.yantp.net
     - +.yaplakal.com
     - +.yastat.net
     - +.yastatic.net
     - +.yclients.com
     - +.ydb.tech
+    - +.yndx-static.net
     - +.yndx.net
+    - +.yougile.com
     - +.youla.io
     - +.yourgood.app
     - +.za-group.net
     - +.zapishu.me
+    - +.zaycev.net
     - +.zentotem.net
+    - +.zont.online
     - +.zsttk.net
     - +.zvuk-b2b.com
     - +.zvuk.com
